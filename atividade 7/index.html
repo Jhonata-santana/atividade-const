@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Compra com Desconto</title>
+</head>
+<body>
+    <h1>Sistema de Compra com Desconto</h1>
+    
+    <label for="customerName">Nome do Cliente:</label>
+    <input type="text" id="customerName" required>
+
+    <label for="quantity">Quantidade de Produtos:</label>
+    <input type="number" id="quantity" min="1" value="1" required>
+
+    <button onclick="calculateTotal()">Calcular Total</button>
+
+    <h2>Resumo da Compra</h2>
+    <div id="summary"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
